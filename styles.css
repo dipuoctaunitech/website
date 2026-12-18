@@ -107,7 +107,7 @@ p {
 }
 
 .container {
-  width: min(1140px, 92vw);
+  width: min(1710px, 95vw);
   margin: 0 auto;
 }
 
@@ -5403,4 +5403,32 @@ html {
   opacity: 1 !important;
   visibility: visible !important;
   transform: none !important;
+}
+
+/* Scale card height to ~125% */
+.glass-card {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+/* Top bar 150% width */
+.nav-glass.container {
+  width: min(1710px, 95vw);
+  max-width: none;
+}
+
+/* Match Let's Connect card height to the left hero column without extra empty space */
+.hero-grid {
+  align-items: stretch;
+}
+.hero-right {
+  display: flex;
+  flex-direction: column;
+}
+.hero-right > .glass-card {
+  flex: 1;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
 }

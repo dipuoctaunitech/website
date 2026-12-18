@@ -213,7 +213,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const filterButtons = document.querySelectorAll('.filter-btn');
   const projectCards = document.querySelectorAll('.project-card');
 
-  const SPOTLIGHT_ORDER = ['erp-aviation', 'b2b-ecommerce', 'retail-saas', 'medicine-dist'];
+  const SPOTLIGHT_ORDER = ['erp-aviation', 'b2b-ecommerce', 'retail-saas', 'inventory-erp', 'quiz-events-platform'];
   const SPOTLIGHT_META = {
     'erp-aviation': {
       num: '01 / 04 · AVIATION · MANAGEMENT SUITE',
@@ -239,14 +239,21 @@ document.addEventListener('DOMContentLoaded', () => {
       stack: ['React', 'MongoDB', 'Python', 'AWS'],
       image: 'assets/project-retail-saas.jpg',
     },
-    'medicine-dist': {
-      num: '04 / 04 · HEALTHCARE · LOGISTICS',
-      title: 'Medicine Distribution',
-      desc: 'Distribution of medicines to pharmacies for a clearing agent, streamlining batch tracking, order fulfillment, and dispatch accuracy.',
-      tags: ['Batch Traceability', 'Pharmacy Network', 'Clearing Ops'],
-      stack: ['Python', 'React', 'MongoDB', 'JSON'],
-      image: 'assets/medicine-distribution.jpg',
-      imageClass: 'project-visual-contain',
+    'inventory-erp': {
+      num: '04 / 05 · ENTERPRISE · ERP',
+      title: 'Inventory Management ERP',
+      desc: 'Complete international-level ERP solution managing inventory, procurement, stores, warehouses, cost centers, and business centers end-to-end.',
+      tags: ['Procurement & Stores', 'Multi-Warehouse', 'Cost & Business Centers'],
+      stack: ['Python', 'React', 'PostgreSQL', 'AWS'],
+      image: 'assets/tech-ecosystem.jpg',
+    },
+    'quiz-events-platform': {
+      num: '05 / 05 · CLOUD PLATFORM · EVENTS',
+      title: 'Quiz, Survey & Events Platform',
+      desc: 'High-concurrency cloud platform for conducting large-scale online quizzes, surveys, and live interactive events with real-time analytics.',
+      tags: ['Large-Scale Hosting', 'Quizzes & Surveys', 'Live Event Ops'],
+      stack: ['React', 'Python', 'MongoDB', 'AWS'],
+      image: 'assets/cloud-transformation.jpg',
     },
   };
 
@@ -415,21 +422,37 @@ document.addEventListener('DOMContentLoaded', () => {
         'Enabled retail outlets to adopt modern cloud software at predictable subscription cost while scaling effortlessly across store locations.',
       stack: ['React', 'Python', 'MongoDB', 'AWS'],
     },
-    'medicine-dist': {
-      image: 'assets/medicine-distribution.jpg',
-      category: 'Healthcare · Supply Chain Logistics',
-      title: 'Medicine Distribution Platform for Clearing Agent',
+    'inventory-erp': {
+      image: 'assets/tech-ecosystem.jpg',
+      category: 'Enterprise · International ERP',
+      title: 'Inventory Management ERP',
       summary:
-        'End-to-end pharmaceutical distribution system connecting a medical clearing agent with partner pharmacies for accurate, timely, and traceable medicine fulfillment.',
+        'Complete international-level ERP solution managing inventory, procurement, stores, multi-location warehouses, cost centers, and business centers in one unified system.',
       features: [
-        'Batch, expiry & inventory tracking across clearing warehouses',
-        'Pharmacy order capture, allocation & dispatch scheduling',
-        'Automated invoicing & fulfillment status visibility',
-        'Exception alerts for stock thresholds and delivery SLAs',
+        'End-to-end procurement workflows, vendor management & purchase approvals',
+        'Multi-warehouse & store inventory tracking with stock transfers and reorder alerts',
+        'Cost center and business center accounting with departmental budget controls',
+        'International multi-currency, tax compliance & audit-ready reporting',
       ],
       outcome:
-        'Reduced manual dispatch errors, accelerated order turnaround to pharmacies, and established complete batch-level traceability.',
-      stack: ['Python', 'React', 'MongoDB', 'JSON'],
+        'Unified global inventory and procurement operations, eliminated stock discrepancies across warehouses, and gave leadership real-time visibility into cost and business centers.',
+      stack: ['Python', 'React', 'PostgreSQL', 'AWS'],
+    },
+    'quiz-events-platform': {
+      image: 'assets/cloud-transformation.jpg',
+      category: 'Cloud Platform · Large-Scale Events',
+      title: 'Quiz, Survey & Events Platform',
+      summary:
+        'High-concurrency cloud-hosted platform built to run large-scale online quizzes, surveys, and interactive events for thousands of simultaneous participants.',
+      features: [
+        'Timed quizzes, dynamic question banks, leaderboards & anti-cheating controls',
+        'Customizable multi-branch surveys with automated response aggregation',
+        'Live event registration, participant management & real-time engagement tools',
+        'Auto-scaling AWS cloud infrastructure engineered for peak traffic spikes',
+      ],
+      outcome:
+        'Delivered seamless, zero-downtime execution for large-scale events and assessments with instant scoring and real-time analytics.',
+      stack: ['React', 'Python', 'MongoDB', 'AWS'],
     },
   };
 
